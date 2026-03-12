@@ -1,0 +1,32 @@
+body { font-family: Arial, sans-serif; margin: 20px; }
+        h2 { text-align: center; margin-bottom: 20px; }
+
+        .success-box {
+            max-width: 500px;
+            margin: 10px auto;
+            padding: 10px;
+            background-color: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+            border-radius: 4px;
+            text-align: center;
+        }
+
+        .details {
+            max-width: 500px;
+            margin: auto;
+            border: 1px solid #ccc;
+            padding: 20px;
+            border-radius: 4px;
+        }
+        .details p { margin: 8px 0; }
+
+        .btn-back {
+            background: #6c757d;
+            color: white;
+            padding: 6px 10px;
+            text-decoration: none;
+            border-radius: 4px;
+            float: right;
+        }
+        .btn-back:hover { background: #5a6268; }
